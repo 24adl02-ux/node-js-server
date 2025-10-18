@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.home {
+  background-color: #a8e6cf; /* Light green background */
+}
+
+nav {
+  margin-top: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+a:hover {
+  color: #ff6600;
+}
